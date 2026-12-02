@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "include": [
+    "/api/*"
+  ],
+  "exclude": [
+    "/img/*",
+    "/_astro/*",
+    "/data/*",
+    "/favicon.ico",
+    "/robots.txt",
+    "/sitemap.xml",
+    "/llms.txt"
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "verified": true,
+  "placeId": "ChIJu4RRJa5hsZQR--zDXopJ9qU",
+  "businessName": "K-Doçuras Confeitaria ltda",
+  "fetchLimit": 50,
+  "displayLimit": 20,
+  "rating": 5.0,
+  "userRatingCount": 11,
+  "updatedAt": "2026-12-02T12:30:00.000Z",
+  "reviews": [
+    {
+      "reviewId": "kdocuras-medeiros-1",
+      "authorName": "Cynthya Assunção",
+      "authorUri": "https://www.google.com/maps/place/K-Do%C3%A7uras+Confeitaria+ltda/@-19.9980744,-46.2183422,17z",
+      "authorPhoto": "",
+      "guideBadge": "Local Guide · Google Maps",
+      "rating": 5,
+      "text": "Minha experiência foi maravilhosa! Não sou de Medeiros, um morador me indicou a Nazaré. Fiz o pedido de forma on-line, fui super bem atendida! O bolo maravilhoso, escolhemos morango com creme, tamanho mini, éramos 12 pessoas, deu para repetir rs. Recomendo super! Muito obrigada!",
+      "relativeTime": "uma semana atrás",
+      "publishTime": "2026-11-25T15:00:00.000Z"
+    },
+    {
+      "reviewId": "kdocuras-medeiros-2",
+      "authorName": "Maria Helena Martins Martins",
+      "authorUri": "https://www.google.com/maps/place/K-Do%C3%A7uras+Confeitaria+ltda/@-19.9980744,-46.2183422,17z",
+      "authorPhoto": "",
+      "guideBadge": "Avaliação no Google Maps",
+      "rating": 5,
+      "text": "Tudo maravilhoso! Bolo super suave, doce na medida certa! O sabor escolhido foi morango com creme!",
+      "relativeTime": "uma semana atrás",
+      "publishTime": "2026-11-24T14:00:00.000Z"
+    },
+    {
+      "reviewId": "kdocuras-medeiros-3",
+      "authorName": "Paolla Santos luiz",
+      "authorUri": "https://www.google.com/maps/place/K-Do%C3%A7uras+Confeitaria+ltda/@-19.9980744,-46.2183422,17z",
+      "authorPhoto": "",
+      "guideBadge": "Avaliação no Google Maps",
+      "rating": 5,
+      "text": "O bolo é muito gostoso, doce na medida certa. Recomendo!",
+      "relativeTime": "uma semana atrás",
+      "publishTime": "2026-11-23T16:00:00.000Z"
+    },
+    {
+      "reviewId": "kdocuras-medeiros-4",
+      "authorName": "Grasielly Ferreira Braz",
+      "authorUri": "https://www.google.com/maps/place/K-Do%C3%A7uras+Confeitaria+ltda/@-19.9980744,-46.2183422,17z",
+      "authorPhoto": "",
+      "guideBadge": "Avaliação no Google Maps",
+      "rating": 5,
+      "text": "Os melhores doces sem dúvidas!",
+      "relativeTime": "um mês atrás",
+      "publishTime": "2026-11-01T12:00:00.000Z"
+    },
+    {
+      "reviewId": "kdocuras-medeiros-5",
+      "authorName": "Fernanda Loirinha",
+      "authorUri": "https://www.google.com/maps/place/K-Do%C3%A7uras+Confeitaria+ltda/@-19.9980744,-46.2183422,17z",
+      "authorPhoto": "",
+      "guideBadge": "Avaliação no Google Maps",
+      "rating": 5,
+      "text": "Excelentes produtos, ótimo atendimento e ainda possui delivery para nossa alegria.",
+      "relativeTime": "um ano atrás",
+      "publishTime": "2025-11-20T12:00:00.000Z"
+    }
+  ],
+  "recentPool": [
+    {
+      "reviewId": "kdocuras-medeiros-1",
+      "authorName": "Cynthya Assunção",
+      "authorUri": "https://www.google.com/maps/place/K-Do%C3%A7uras+Confeitaria+ltda/@-19.9980744,-46.2183422,17z",
+      "authorPhoto": "",
+      "guideBadge": "Local Guide · Google Maps",
+      "rating": 5,
+      "text": "Minha experiência foi maravilhosa! Não sou de Medeiros, um morador me indicou a Nazaré. Fiz o pedido de forma on-line, fui super bem atendida! O bolo maravilhoso, escolhemos morango com creme, tamanho mini, éramos 12 pessoas, deu para repetir rs. Recomendo super! Muito obrigada!",
+      "relativeTime": "uma semana atrás",
+      "publishTime": "2026-11-25T15:00:00.000Z"
+    },
+    {
+      "reviewId": "kdocuras-medeiros-2",
+      "authorName": "Maria Helena Martins Martins",
+      "authorUri": "https://www.google.com/maps/place/K-Do%C3%A7uras+Confeitaria+ltda/@-19.9980744,-46.2183422,17z",
+      "authorPhoto": "",
+      "guideBadge": "Avaliação no Google Maps",
+      "rating": 5,
+      "text": "Tudo maravilhoso! Bolo super suave, doce na medida certa! O sabor escolhido foi morango com creme!",
+      "relativeTime": "uma semana atrás",
+      "publishTime": "2026-11-24T14:00:00.000Z"
+    },
+    {
+      "reviewId": "kdocuras-medeiros-3",
+      "authorName": "Paolla Santos luiz",
+      "authorUri": "https://www.google.com/maps/place/K-Do%C3%A7uras+Confeitaria+ltda/@-19.9980744,-46.2183422,17z",
+      "authorPhoto": "",
+      "guideBadge": "Avaliação no Google Maps",
+      "rating": 5,
+      "text": "O bolo é muito gostoso, doce na medida certa. Recomendo!",
+      "relativeTime": "uma semana atrás",
+      "publishTime": "2026-11-23T16:00:00.000Z"
+    },
+    {
+      "reviewId": "kdocuras-medeiros-4",
+      "authorName": "Grasielly Ferreira Braz",
+      "authorUri": "https://www.google.com/maps/place/K-Do%C3%A7uras+Confeitaria+ltda/@-19.9980744,-46.2183422,17z",
+      "authorPhoto": "",
+      "guideBadge": "Avaliação no Google Maps",
+      "rating": 5,
+      "text": "Os melhores doces sem dúvidas!",
+      "relativeTime": "um mês atrás",
+      "publishTime": "2026-11-01T12:00:00.000Z"
+    },
+    {
+      "reviewId": "kdocuras-medeiros-5",
+      "authorName": "Fernanda Loirinha",
+      "authorUri": "https://www.google.com/maps/place/K-Do%C3%A7uras+Confeitaria+ltda/@-19.9980744,-46.2183422,17z",
+      "authorPhoto": "",
+      "guideBadge": "Avaliação no Google Maps",
+      "rating": 5,
+      "text": "Excelentes produtos, ótimo atendimento e ainda possui delivery para nossa alegria.",
+      "relativeTime": "um ano atrás",
+      "publishTime": "2025-11-20T12:00:00.000Z"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+---
+import '../../styles/tokens.css';
+import '../../styles/base.css';
+import '../../styles/sections.css';
+import '../../styles/menus.css';
+import '../../styles/reviews.css';
+import { BUSINESS, STORE_UNITS } from '../../data/business';
+import { buildPageSchemaGraph } from '../../domain/seoSchema';
+import { sanitizeUrl } from '../../domain/whatsapp';
+import { HeaderNav } from '../../components/HeaderNav';
+import { FooterContent, WhatsAppFloatWidget } from '../../components/FooterAndFloat';
+
+const pageTitle = 'Política de Privacidade | K-Doçuras Confeitaria';
+const pageDesc =
+  'Transparência sobre dados, minimização de coleta, atendimento via WhatsApp e direitos do titular na K-Doçuras Confeitaria.';
+const schemaJson = JSON.stringify(buildPageSchemaGraph('/politica-de-privacidade', pageTitle));
+const telHref = sanitizeUrl(BUSINESS.phoneHref);
+---
+<!doctype html>
+<html lang="pt-BR" data-site-mode="lp">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Política de Privacidade | K-Doçuras Confeitaria</title>
+    <meta name="description" content="Transparência sobre dados, minimização de coleta, atendimento via WhatsApp e direitos do titular na K-Doçuras Confeitaria." />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href="https://newkdocuras.pages.dev/politica-de-privacidade" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={`${BUSINESS.siteUrl}/politica-de-privacidade`} />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDesc} />
+    <meta property="og:image" content={`${BUSINESS.siteUrl}/img/og-capa-1200x630.webp`} />
+    <meta property="og:locale" content="pt_BR" />
+    <meta name="theme-color" content="#2d1b12" />
+    <link rel="icon" type="image/png" href="/img/icon-192.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+    <script is:inline type="application/ld+json" set:html={schemaJson.replace(/</g, '\\u003c')} />
+  </head>
+  <body>
+    <header id="topo">
+      <HeaderNav />
+    </header>
+    <main class="secao">
+      <div class="wrap" style="max-width:780px;">
+        <p class="etiqueta"><i></i>Privacidade e Transparência (LGPD)</p>
+        <h1 class="titulo-m" style="margin-bottom:24px;">Política de Privacidade</h1>
+        <p>
+          A <strong>{BUSINESS.legalName}</strong> (CNPJ {BUSINESS.cnpj}), com sede em {STORE_UNITS[0].street}, {STORE_UNITS[0].city}/{STORE_UNITS[0].state}, respeita a Lei Geral de Proteção de Dados (Lei nº 13.709/2018).
+        </p>
+        <h2 style="font-size:24px;margin:28px 0 12px;">1. Minimização de dados e cookies</h2>
+        <p>
+          Este site institucional não utiliza rastreadores publicitários nem pixels de terceiros sem consentimento prévio. Ao preencher o simulador de encomenda, nenhuma informação é gravada em servidores: a mensagem é formatada localmente no seu navegador para você decidir enviá-la pelo WhatsApp.
+        </p>
+        <h2 style="font-size:24px;margin:28px 0 12px;">2. Finalidade do atendimento</h2>
+        <p>
+          As informações compartilhadas voluntariamente pelo WhatsApp ({BUSINESS.phoneDisplay}) são utilizadas exclusivamente para orçamento, personalização de bolos, preparo de pedidos e logística de retirada ou entrega em Medeiros e Bambuí.
+        </p>
+        <h2 style="font-size:24px;margin:28px 0 12px;">3. Direitos do titular (Art. 18 da LGPD)</h2>
+        <p>
+          Você pode solicitar confirmação, correção ou exclusão de dados de pedidos diretamente pelo telefone <a href={telHref}>{BUSINESS.phoneDisplay}</a> junto à nossa equipe.
+        </p>
+        <p style="margin-top:32px;">
+          <a class="botao botao--escuro" href="/" style="color:#fffdf9;text-decoration:none;">Voltar para a página inicial</a>
+        </p>
+      </div>
+    </main>
+    <footer>
+      <FooterContent />
+    </footer>
+    <WhatsAppFloatWidget />
+    <script src="../../scripts/main.ts"></script>
+  </body>
+</html>

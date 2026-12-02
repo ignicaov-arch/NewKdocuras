@@ -1,0 +1,39 @@
+:root {
+  color-scheme: light;
+  --creme: #faf5ee;
+  --papel: #fffdf9;
+  --areia: #efe5d8;
+  --menta: #a8d8c6;
+  --menta-viva: #79bfa6;
+  --menta-suave: #e6f4ef;
+  --menta-texto: #1b5a46;
+  --menta-clara: #bfe8d9;
+  --cacau: #2d1b12;
+  --cacau-2: #3b2318;
+  --texto: #2d1b12;
+  --texto-suave: #5e493d;
+  --dourado: #c99a4e;
+  --dourado-claro: #edd6a6;
+  --linha: rgba(45, 27, 18, 0.12);
+  --linha-clara: rgba(255, 253, 249, 0.16);
+
+  --ui-bg: var(--creme);
+  --ui-surface: var(--papel);
+  --ui-surface-hover: var(--menta-suave);
+  --ui-ink: var(--texto);
+  --ui-muted: var(--texto-suave);
+  --ui-border: rgba(45, 27, 18, 0.18);
+  --ui-accent: var(--menta-texto);
+  --scrollbar-thumb: #6f5a4d;
+  --scrollbar-track: #efe5d8;
+  accent-color: var(--menta-texto);
+
+  --fonte-titulo: 'Bricolage Grotesque', system-ui, -apple-system, sans-serif;
+  --fonte-serif: 'Instrument Serif', Georgia, serif;
+  --fonte-texto: 'Bricolage Grotesque', system-ui, -apple-system, sans-serif;
+
+  --raio: 28px;
+  --raio-m: 20px;
+  --largura: 1240px;
+  --respiro: clamp(72px, 9vw, 128px);
+}

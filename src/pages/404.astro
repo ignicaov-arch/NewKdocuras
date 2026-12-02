@@ -1,0 +1,64 @@
+---
+import '../styles/tokens.css';
+import '../styles/base.css';
+import '../styles/sections.css';
+import '../styles/menus.css';
+import '../styles/reviews.css';
+import { BUSINESS } from '../data/business';
+import { buildPageSchemaGraph } from '../domain/seoSchema';
+import { buildWhatsAppUrl, sanitizeUrl } from '../domain/whatsapp';
+import { HeaderNav } from '../components/HeaderNav';
+import { FooterContent, WhatsAppFloatWidget } from '../components/FooterAndFloat';
+
+const pageTitle = 'Página não encontrada | K-Doçuras Confeitaria';
+const pageDesc =
+  'A página solicitada não foi encontrada. Volte para o cardápio da K-Doçuras Confeitaria ou acesse o LinkBio.';
+const wppHref = sanitizeUrl(buildWhatsAppUrl('Olá! Estava navegando no site da K-Doçuras e preciso de ajuda.'));
+const schemaJson = JSON.stringify(buildPageSchemaGraph('/404', pageTitle));
+---
+<!doctype html>
+<html lang="pt-BR" data-site-mode="lp">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Página não encontrada | K-Doçuras Confeitaria</title>
+    <meta name="description" content="A página solicitada não foi encontrada. Volte para o cardápio da K-Doçuras Confeitaria ou acesse o LinkBio." />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href="https://newkdocuras.pages.dev/404" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={`${BUSINESS.siteUrl}/404`} />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDesc} />
+    <meta property="og:image" content={`${BUSINESS.siteUrl}/img/og-capa-1200x630.webp`} />
+    <meta name="theme-color" content="#2d1b12" />
+    <link rel="icon" type="image/png" href="/img/icon-192.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+    <script is:inline type="application/ld+json" set:html={schemaJson.replace(/</g, '\\u003c')} />
+  </head>
+  <body>
+    <header id="topo">
+      <HeaderNav />
+    </header>
+    <main class="secao">
+      <div class="wrap" style="max-width:680px;text-align:center;">
+        <p class="etiqueta"><i></i>Erro 404</p>
+        <h1 class="titulo-l" style="margin-bottom:20px;">Essa página não existe.<br /><em>Mas a vitrine está aberta.</em></h1>
+        <p style="color:var(--texto-suave);margin-bottom:28px;">
+          O endereço que você acessou foi movido ou digitado com alguma letra diferente. Volte para a página inicial ou acesse nossos links rápidos.
+        </p>
+        <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
+          <a class="botao" href="/" style="color:#2d1b12;text-decoration:none;">Ir para o Início</a>
+          <a class="botao botao--linha" href="/linkbio" style="color:#2d1b12;text-decoration:none;">Abrir LinkBio</a>
+          <a class="botao botao--escuro" href={wppHref} target="_blank" rel="noopener" style="color:#fffdf9;text-decoration:none;">Falar no WhatsApp</a>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <FooterContent />
+    </footer>
+    <WhatsAppFloatWidget />
+    <script src="../scripts/main.ts"></script>
+  </body>
+</html>

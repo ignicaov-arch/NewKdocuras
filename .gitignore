@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.astro/
+.wrangler/
+coverage/
+.visual-audit/
+.skills-gates/
+.env
+.env.*
+.dev.vars
+raw-img/
+*.log

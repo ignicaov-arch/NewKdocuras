@@ -1,0 +1,81 @@
+---
+import '../../styles/tokens.css';
+import '../../styles/base.css';
+import '../../styles/reviews.css';
+import '../../styles/linkbio.css';
+import { BUSINESS, STORE_UNITS } from '../../data/business';
+import { buildPageSchemaGraph } from '../../domain/seoSchema';
+import { sanitizeUrl } from '../../domain/whatsapp';
+import { BrandSeal } from '../../components/BrandSeal';
+import { LinkBioBody } from '../../components/LinkBioCard';
+import { ReviewsMarkup } from '../../components/StoryAndReviews';
+import { WhatsAppFloatWidget } from '../../components/FooterAndFloat';
+
+const pageTitle = 'LinkBio K-Doçuras Confeitaria | Medeiros e Bambuí';
+const pageDesc =
+  'Acesse rapidamente WhatsApp, cardápio de tortinhas e bolos, endereços em Medeiros e Bambuí e avaliações 5 estrelas da K-Doçuras Confeitaria.';
+const schemaJson = JSON.stringify(buildPageSchemaGraph('/linkbio', pageTitle));
+const telHref = sanitizeUrl(BUSINESS.phoneHref);
+---
+<!doctype html>
+<html lang="pt-BR" data-site-mode="lp">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>LinkBio K-Doçuras Confeitaria | Medeiros e Bambuí</title>
+    <meta name="description" content="Acesse rapidamente WhatsApp, cardápio de tortinhas e bolos, endereços em Medeiros e Bambuí e avaliações 5 estrelas da K-Doçuras Confeitaria." />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href="https://newkdocuras.pages.dev/linkbio" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={`${BUSINESS.siteUrl}/linkbio`} />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDesc} />
+    <meta property="og:image" content={`${BUSINESS.siteUrl}/img/og-capa-1200x630.webp`} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content={BUSINESS.fullTitle} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#2d1b12" />
+    <link rel="icon" type="image/png" href="/img/icon-192.png" />
+    <link rel="apple-touch-icon" href="/img/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+    <script is:inline type="application/ld+json" set:html={schemaJson.replace(/</g, '\\u003c')} />
+  </head>
+  <body>
+    <header class="nap-bar">
+      <div class="wrap nap-bar__inner">
+        <p style="margin:0;"><strong>{BUSINESS.fullTitle}</strong> · Medeiros e Bambuí/MG</p>
+        <a class="nap-bar__tel" href={telHref}>{BUSINESS.phoneDisplay}</a>
+      </div>
+    </header>
+    <main class="bio-shell">
+      <div class="bio-card">
+        <LinkBioBody>
+          <BrandSeal size={88} />
+          <h1 class="bio-title">{BUSINESS.fullTitle}</h1>
+        </LinkBioBody>
+        <section
+          class="bio-reviews"
+          id="depoimentos"
+          data-google-reviews
+          data-reviews-layout="single"
+          data-max-reviews="20"
+        >
+          <ReviewsMarkup layout="single" title="Avaliações 5★ no Google" />
+        </section>
+        <footer class="bio-footer">
+          <address style="font-style:normal;margin:0 0 6px;">
+            {STORE_UNITS[0].street} · Medeiros/MG | {STORE_UNITS[1].street} · Bambuí/MG · {BUSINESS.phoneDisplay}
+          </address>
+          <a href="/politica-de-privacidade">Política de Privacidade (LGPD)</a>
+        </footer>
+      </div>
+    </main>
+    <WhatsAppFloatWidget />
+    <script src="../../scripts/linkbio.ts"></script>
+  </body>
+</html>
