@@ -109,10 +109,25 @@
   .espaco { grid-template-columns: 1fr; }
 }
 @media (max-width: 560px) {
+  .hero { padding: 8px 10px 10px; }
+  .hero__moldura { min-height: max(490px, calc(100dvh - 118px)); padding: 38px 18px 82px; }
+  .hero__titulo { font-size: clamp(34px, 9.5vw, 46px); }
+  .hero__lead { margin: 16px auto 22px; font-size: 15.5px; }
+  .hero__fatos { margin-top: 20px; flex-direction: column; align-items: center; gap: 6px; font-size: 13.5px; padding-inline: 18px; }
+  .hero__fatos li + li::before { display: none; }
   .bento, .comodidades { grid-template-columns: 1fr; }
-  .festa--extra { grid-column: auto; }
+  .festa { min-height: 340px; padding: 18px; }
+  .festa--extra { grid-column: auto; min-height: 0; }
   .festa__seta { display: none; }
+  .numeros strong { font-size: clamp(36px, 9.5vw, 48px); }
+  .numeros li { padding: 18px 14px 0 0; }
   .hero__acoes { flex-direction: column; width: 100%; }
   .hero__acoes .botao { width: 100%; justify-content: space-between; }
   .hero__acoes .botao--vidro { justify-content: center; }
+}
+@media (max-width: 640px) and (max-height: 700px) {
+  .hero__moldura { min-height: auto; padding: 26px 16px 76px; }
+  .hero__titulo { font-size: clamp(32px, 8.8vw, 42px); }
+  .hero__lead { margin: 12px auto 16px; font-size: 14.5px; }
+  .hero__fatos { margin-top: 14px; gap: 4px; font-size: 13px; }
 }

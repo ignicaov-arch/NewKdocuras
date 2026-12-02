@@ -1,28 +1,10 @@
-import { execFileSync, spawn } from 'node:child_process';
-import { chromium } from 'playwright';
+import { execFileSync } from 'node:child_process';
+import { launchPlaywrightBrowser, startPreviewServer, waitForServer } from './shared/previewServer.mjs';
 
 const BASE_URL = 'http://127.0.0.1:4321';
 
-async function waitForServer(url, timeoutMs = 15000) {
-  const start = Date.now();
-  while (Date.now() - start < timeoutMs) {
-    try {
-      const res = await fetch(url);
-      if (res.ok) return;
-    } catch {
-      /* waiting */
-    }
-    await new Promise((r) => setTimeout(r, 250));
-  }
-  throw new Error('Preview server did not start in time.');
-}
-
 async function verifyRuntime() {
-  const astroBin = process.platform === 'win32' ? 'node_modules\\.bin\\astro.cmd' : 'astro';
-  const server = spawn(astroBin, ['preview', '--host', '127.0.0.1', '--port', '4321'], {
-    stdio: 'ignore',
-    shell: process.platform === 'win32'
-  });
+  const server = startPreviewServer('127.0.0.1', '4321');
 
   try {
     await waitForServer(BASE_URL);
@@ -32,11 +14,7 @@ async function verifyRuntime() {
       { stdio: 'inherit' }
     );
 
-    let browser;
-    for (const opt of [{ headless: true }, { headless: true, channel: 'msedge' }, { headless: true, channel: 'chrome' }]) {
-      try { browser = await chromium.launch(opt); break; } catch { /* next */ }
-    }
-    if (!browser) throw new Error('Navegador Playwright não encontrado.');
+    const browser = await launchPlaywrightBrowser();
     try {
       for (const route of ['/', '/linkbio']) {
         const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 } });

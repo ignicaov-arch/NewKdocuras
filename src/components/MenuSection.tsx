@@ -86,10 +86,10 @@ export const MenuDarkContent: React.FC = () => {
           <tbody>
             {SERVICE_COMPARISON_ROWS.map((row) => (
               <tr key={row.modalidade}>
-                <td><strong>{row.modalidade}</strong></td>
-                <td>{row.idealPara}</td>
-                <td>{row.disponibilidade}</td>
-                <td>{row.atendimento}</td>
+                <td data-label="Modalidade"><strong>{row.modalidade}</strong></td>
+                <td data-label="Ideal para">{row.idealPara}</td>
+                <td data-label="Disponibilidade">{row.disponibilidade}</td>
+                <td data-label="Atendimento">{row.atendimento}</td>
               </tr>
             ))}
           </tbody>

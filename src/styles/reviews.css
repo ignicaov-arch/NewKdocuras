@@ -18,14 +18,14 @@
 @keyframes gmn-ltr { from { transform: translate3d(-50%, 0, 0); } to { transform: translate3d(0, 0, 0); } }
 
 .review-card {
-  flex: none; width: min(360px, 84vw); padding: 22px; border-radius: var(--raio-m);
+  flex: none; width: min(360px, calc(100vw - 44px)); padding: 20px; border-radius: var(--raio-m);
   background: var(--papel); border: 1px solid var(--linha); cursor: pointer;
   display: flex; flex-direction: column; gap: 12px; text-align: left;
   box-shadow: 0 4px 20px -6px rgba(45, 27, 18, 0.08);
   transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s;
 }
 .review-card:hover { transform: translateY(-3px); border-color: var(--menta-viva); }
-.review-card--compact { width: min(310px, 82vw); padding: 18px; }
+.review-card--compact { width: min(304px, calc(100vw - 64px)); padding: 16px; }
 .gmaps-card-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
 .gmaps-author-wrap { display: flex; align-items: center; gap: 10px; min-width: 0; }
 .gmaps-avatar, .gmaps-avatar-fallback { width: 36px; height: 36px; border-radius: 50%; flex: none; object-fit: cover; }

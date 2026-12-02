@@ -46,4 +46,22 @@
 .bio-reviews__head { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 8px; margin-bottom: 12px; }
 .bio-reviews__title { font-size: 22px; color: var(--cacau); }
 .bio-footer { margin-top: 24px; text-align: center; font-size: 12.5px; color: var(--texto-suave); }
-.bio-footer a { font-weight: 600; text-decoration: none; color: var(--menta-texto); }
+.bio-footer a { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 8px 14px; font-weight: 600; text-decoration: none; color: var(--menta-texto); }
+
+@media (max-width: 640px) {
+  .bio-shell { padding: 12px 12px 92px; }
+  .bio-card { padding: 20px 14px; border-radius: 26px; }
+  .bio-head { gap: 8px; }
+  .bio-title { font-size: clamp(24px, 7.2vw, 32px); }
+  .bio-slogan { font-size: 19px; }
+  .bio-links { gap: 10px; margin-top: 18px; }
+  .bio-link { min-height: 60px; padding: 12px 14px 12px 16px; border-radius: 18px; }
+  .bio-showcase { gap: 8px; }
+}
+@media (max-width: 640px) and (max-height: 700px) {
+  .bio-card { padding: 16px 14px; }
+  .bio-head { gap: 6px; }
+  .bio-meta { font-size: 13px; }
+  .bio-links { gap: 8px; margin-top: 12px; }
+  .bio-link { min-height: 54px; padding: 10px 14px; }
+}

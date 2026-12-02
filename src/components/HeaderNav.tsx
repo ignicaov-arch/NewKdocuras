@@ -17,7 +17,11 @@ export const HeaderNav: React.FC = () => {
           <p style={{ margin: 0, display: 'flex', alignItems: 'center', gap: '8px' }}>
             <HollySprigIcon size={16} />
             <span>
-              <strong>{BUSINESS.fullTitle}</strong> · Especial de Natal · R. Aladim Leite de Faria, 100 · Medeiros e Bambuí/MG
+              <strong>
+                K-Doçuras<span className="nap-bar__detail"> Confeitaria</span>
+              </strong>
+              <span className="nap-bar__detail"> · Especial de Natal · R. Aladim Leite de Faria, 100</span>
+              <span> · Medeiros e Bambuí/MG</span>
             </span>
           </p>
           <div style={{ display: 'flex', alignItems: 'center', gap: '14px' }}>
