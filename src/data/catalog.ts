@@ -35,52 +35,52 @@ export const BENTO_CATEGORIES: readonly BentoCategory[] = [
     slotClass: 'festa--a',
     tag: 'morango com creme & florais',
     title: 'Bolos de Festa',
-    description: 'Massa macia, recheios equilibrados e acabamento artesanal em chantilly, flores ou temas infantis.',
+    description: 'Massa leve, recheios equilibrados e acabamento artesanal para ceias e aniversários.',
     imageBase: 'bolos',
-    imageAlt: 'Bolo artesanal branco com morangos frescos e rosas delicadas em chantilly',
+    imageAlt: 'Bolo artesanal branco com morangos frescos e rosetas de creme da K-Doçuras',
     width: 1600,
-    height: 1000,
+    height: 1066,
     sizes: '(max-width: 860px) 92vw, 58vw',
     whatsappMsg: 'Olá! Gostaria de encomendar um bolo de festa da K-Doçuras.'
   },
   {
     id: 'tortas',
     slotClass: 'festa--b',
-    tag: 'a partir de R$ 17,00',
-    title: 'Tortas e Tortinhas',
-    description: 'Limão, Sonho de Valsa, abacaxi e tortas decoradas com chocolate branco e frutas frescas.',
+    tag: 'limão R$ 17 · abacaxi fresca',
+    title: 'Tortinhas Gourmet',
+    description: 'Tortinha de Limão com raspas de chocolate branco, Abacaxi cremoso e Sonho de Valsa.',
     imageBase: 'tortas',
-    imageAlt: 'Torta gourmet decorada com chocolate branco e frutas frescas ao lado de tortinha de limão',
+    imageAlt: 'Fatia real de tortinha de limão da K-Doçuras com raspas de chocolate branco e raspas de limão',
     width: 1200,
-    height: 1600,
+    height: 900,
     sizes: '(max-width: 860px) 92vw, 40vw',
-    whatsappMsg: 'Olá! Quero saber quais tortas e tortinhas estão disponíveis hoje na K-Doçuras.'
+    whatsappMsg: 'Olá! Quero pedir tortinhas de Limão, Abacaxi ou Sonho de Valsa na K-Doçuras.'
   },
   {
     id: 'doces',
     slotClass: 'festa--c',
-    tag: 'copos, potes & latas',
-    title: 'Copos e Presentes',
-    description: 'Copo Brownie Trufado, bolo no pote, brownies embalados e latas com laço de cetim dourado.',
+    tag: 'edição de natal na caixa',
+    title: 'Sobremesas de Natal',
+    description: 'Bombom de Uva cremoso e Red Velvet com Ninho em caixas acrílicas e sacolas natalinas.',
     imageBase: 'doces',
-    imageAlt: 'Copo brownie trufado em camadas ao lado de lata presenteável com laço dourado',
+    imageAlt: 'Sobremesas reais de Natal da K-Doçuras em caixa acrílica de Bombom de Uva e Red Velvet com árvore natalina ao fundo',
     width: 1200,
-    height: 1600,
+    height: 1500,
     sizes: '(max-width: 860px) 92vw, 40vw',
-    whatsappMsg: 'Olá! Quero pedir copos brownie trufado ou latas de presente da K-Doçuras.'
+    whatsappMsg: 'Olá! Quero reservar as sobremesas de Natal na caixa (Bombom de Uva / Red Velvet) da K-Doçuras.'
   },
   {
     id: 'caseiros',
     slotClass: 'festa--d',
-    tag: 'brigadeiro & bicolor',
-    title: 'Bolos Caseiros',
-    description: 'Sabor de receita da casa com cobertura cremosa de chocolate ao leite ou dupla cobertura bicolor.',
+    tag: 'ganache bicolor natalino',
+    title: 'Pote Feliz Natal',
+    description: 'Sobremesa cremosa com cobertura marmorizada de dois chocolates no pote festivo de Natal.',
     imageBase: 'caseiros',
-    imageAlt: 'Bolo caseiro vulcão com calda cremosa bicolor de chocolate ao leite e brigadeiro branco',
-    width: 1600,
-    height: 1000,
+    imageAlt: 'Pote natalino real da K-Doçuras com cobertura marmorizada de chocolate e decoração Um Feliz Natal',
+    width: 1200,
+    height: 960,
     sizes: '(max-width: 860px) 92vw, 58vw',
-    whatsappMsg: 'Olá! Quero encomendar um bolo caseiro ou vulcão da K-Doçuras.'
+    whatsappMsg: 'Olá! Quero encomendar o Pote Feliz Natal com ganache bicolor da K-Doçuras.'
   }
 ];
 
@@ -92,12 +92,12 @@ export const MENU_BLOCKS: readonly MenuBlock[] = [
     priceValue: 'R$ 17',
     priceSuffix: 'unidade na loja',
     items: [
-      'Tortinha de Limão (R$ 17,00)',
-      'Tortinha Sonho de Valsa (R$ 18,00)',
-      'Tortinha de Abacaxi fresca',
-      'Copo Brownie Trufado (R$ 19,00)',
+      'Tortinha de Limão com chocolate branco (R$ 17)',
+      'Tortinha Sonho de Valsa (R$ 18)',
+      'Tortinha cremosa de Abacaxi fresca',
+      'Copo Brownie Trufado (R$ 19)',
       'Bolo no Pote artesanal',
-      'Brownies embalados para viagem'
+      'Pudim de Leite Condensado cremoso'
     ],
     footnote: 'pronta entrega e delivery diário'
   },
@@ -106,7 +106,7 @@ export const MENU_BLOCKS: readonly MenuBlock[] = [
     title: 'Bolos & Festas',
     priceLabel: 'tamanho mini até',
     priceValue: 'Sob medida',
-    priceSuffix: 'para sua comemoração',
+    priceSuffix: 'para sua ceia ou festa',
     items: [
       'Bolo Morango com Creme (o mais pedido)',
       'Chantilly texturizado com rosas florais',
@@ -119,19 +119,19 @@ export const MENU_BLOCKS: readonly MenuBlock[] = [
   },
   {
     num: '03',
-    title: 'Presentes & Sazonais',
-    priceLabel: 'embalagens com',
-    priceValue: 'Laço Dourado',
-    priceSuffix: 'prontas para encantar',
+    title: 'Especial de Natal',
+    priceLabel: 'encomendas com',
+    priceValue: 'Clima Natalino',
+    priceSuffix: 'prontas para presentear',
     items: [
-      'Lata cilíndrica presenteável K-Doçuras',
-      'Sobremesa na caixa de acrílico',
-      'Pudim de Leite Condensado cremoso',
-      'Fatias gourmet selecionadas do dia',
-      'Caixinhas de morango e doces finos',
-      'Cardápio especial de Natal e datas festivas'
+      'Sobremesa Bombom de Uva na caixa acrílica',
+      'Sobremesa Red Velvet com creme de Ninho',
+      'Pote Feliz Natal com ganache marmorizado',
+      'Cones Recheados em caixa natalina de paz',
+      'Lata cilíndrica com laço de cetim dourado',
+      'Sacolas de Natal exclusivas para presente'
     ],
-    footnote: 'retirada em Medeiros e Bambuí'
+    footnote: 'reserve para ceia em Medeiros e Bambuí'
   }
 ];
 
@@ -139,8 +139,8 @@ export const ORDER_STEPS: readonly OrderStep[] = [
   {
     num: '01',
     badge: 'escolha rápida',
-    title: 'Vitrine ou Tema',
-    description: 'Veja se prefere um item pronto da vitrine ou um bolo personalizado para sua data.'
+    title: 'Vitrine ou Natal',
+    description: 'Veja se prefere um item pronto da vitrine, bolo ou sobremesa especial de Natal.'
   },
   {
     num: '02',
@@ -170,20 +170,20 @@ export const SERVICE_COMPARISON_ROWS: readonly {
 }[] = [
   {
     modalidade: 'Vitrine e Pronta Entrega',
-    idealPara: 'Tortinhas, Copo Brownie Trufado, bolo no pote e fatias',
+    idealPara: 'Tortinhas de Limão e Abacaxi, Copo Brownie Trufado e pudim',
     disponibilidade: 'Todos os dias conforme estoque da vitrine',
     atendimento: 'Retirada em loja ou delivery'
   },
   {
     modalidade: 'Bolos Sob Encomenda',
-    idealPara: 'Aniversários, mini bolos (12 pessoas) e eventos',
+    idealPara: 'Aniversários, mini bolos (12 pessoas), ceias e eventos',
     disponibilidade: 'Reserva antecipada de sabor e decoração',
     atendimento: 'Medeiros e Bambuí via WhatsApp'
   },
   {
-    modalidade: 'Latas e Kits Presente',
-    idealPara: 'Datas especiais, Natal, agradecimentos e mimos',
-    disponibilidade: 'Embalagens com laço dourado e caixa acrílica',
-    atendimento: 'Pronta entrega ou encomenda programada'
+    modalidade: 'Cardápio Especial de Natal',
+    idealPara: 'Bombom de Uva, Red Velvet, Cones Natalinos e Pote Feliz Natal',
+    disponibilidade: 'Embalagens acrílicas, cones e sacolas natalinas',
+    atendimento: 'Encomenda programada para dezembro'
   }
 ];

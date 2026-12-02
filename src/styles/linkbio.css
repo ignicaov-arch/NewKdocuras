@@ -26,6 +26,8 @@
 .bio-link:hover { transform: translateY(-2px); background: var(--menta-suave); border-color: var(--menta-viva); }
 .bio-link--primary { background: var(--cacau); color: var(--papel); border-color: transparent; }
 .bio-link--primary:hover { background: var(--cacau-2); }
+.bio-link--natal { background: var(--natal); color: var(--papel); border-color: transparent; }
+.bio-link--natal:hover { background: var(--natal-escuro); }
 .bio-link--mint { background: var(--menta); color: var(--cacau); border-color: transparent; }
 .bio-link--mint:hover { background: var(--menta-viva); }
 .bio-link__text { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
@@ -33,6 +35,7 @@
 .bio-link__sub { font-size: 12.5px; opacity: 0.85; }
 .bio-link__icon { flex: none; display: grid; place-items: center; width: 42px; height: 42px; border-radius: 14px; background: rgba(45, 27, 18, 0.08); }
 .bio-link--primary .bio-link__icon { background: var(--menta); color: var(--cacau); }
+.bio-link--natal .bio-link__icon { background: rgba(255, 253, 249, 0.18); color: #edd6a6; }
 
 .bio-showcase { margin-top: 24px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 .bio-shot { margin: 0; border-radius: 18px; overflow: hidden; aspect-ratio: 4 / 3; position: relative; background: var(--cacau); }

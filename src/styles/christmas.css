@@ -1,0 +1,91 @@
+.natal-neve {
+  position: fixed;
+  inset: 0;
+  z-index: 42;
+  pointer-events: none;
+  overflow: hidden;
+  contain: layout style;
+}
+
+.natal-floco {
+  position: absolute;
+  top: -32px;
+  left: var(--x);
+  opacity: var(--o, 0.8);
+  will-change: transform;
+  animation: natal-cair var(--d) linear var(--atraso) infinite;
+}
+
+.natal-floco--neve {
+  width: var(--s);
+  height: var(--s);
+  border-radius: 50%;
+  background: radial-gradient(circle, #ffffff 35%, rgba(255, 253, 249, 0.2) 100%);
+  box-shadow: 0 0 8px rgba(255, 255, 255, 0.55);
+}
+
+.natal-floco--doce {
+  display: grid;
+  place-items: center;
+  filter: drop-shadow(0 2px 5px rgba(45, 27, 18, 0.22));
+}
+
+@keyframes natal-cair {
+  0% {
+    transform: translate3d(0, -40px, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(var(--deriva), 52vh, 0) rotate(calc(var(--giro) * 0.5));
+  }
+  100% {
+    transform: translate3d(calc(var(--deriva) * -0.4), 108vh, 0) rotate(var(--giro));
+  }
+}
+
+.natal-canto {
+  position: absolute;
+  top: 12px;
+  pointer-events: none;
+  z-index: 2;
+  opacity: 0.92;
+}
+.natal-canto--esq { left: 14px; }
+.natal-canto--dir { right: 14px; }
+
+.natal-guirlanda {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.natal-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: var(--natal);
+  color: #fffdf9;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.bio-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.bio-card::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 5px;
+  background: linear-gradient(90deg, var(--natal), var(--dourado), var(--menta-viva), var(--natal));
+}
+
+@media (max-width: 560px) {
+  .natal-canto svg { width: 42px; height: 42px; }
+}

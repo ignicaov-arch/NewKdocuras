@@ -1,16 +1,22 @@
 import React from 'react';
 import { MENU_BLOCKS, ORDER_STEPS, SERVICE_COMPARISON_ROWS } from '../data/catalog';
-import { buildWhatsAppUrl, safeHref } from '../domain/whatsapp';
+import { buildWhatsAppUrl, sanitizeUrl } from '../domain/whatsapp';
+import { ChristmasCornerOrnament, HollySprigIcon } from './ChristmasDecor';
 
 export const MenuDarkContent: React.FC = () => {
-  const kitHref = safeHref(
-    buildWhatsAppUrl('Olá! Quero consultar disponibilidade de bolos, tortinhas ou kits presente na K-Doçuras.')
+  const kitHref = sanitizeUrl(
+    buildWhatsAppUrl('Olá! Quero consultar disponibilidade de bolos, tortinhas ou sobremesas de Natal na K-Doçuras.')
   );
 
   return (
-    <div className="wrap">
+    <div className="wrap" style={{ position: 'relative' }}>
+      <ChristmasCornerOrnament side="esq" />
+      <ChristmasCornerOrnament side="dir" />
       <div className="cabeca cabeca--centro">
-        <p className="etiqueta etiqueta--clara"><i></i>Cardápio e encomendas</p>
+        <p className="etiqueta etiqueta--clara">
+          <HollySprigIcon size={15} />
+          Cardápio e Especial de Natal
+        </p>
         <h2 className="titulo-l">
           Vitrine pronta hoje
           <br />

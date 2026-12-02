@@ -1,4 +1,5 @@
 import { buildOrderMessage, buildWhatsAppUrl } from '../domain/whatsapp';
+import { initChristmasSnow } from './christmasSnow';
 import { hydrateGoogleReviews } from './googleReviewsHydrator';
 import { setupLenisAndMotion } from './lenisMotion';
 
@@ -87,6 +88,7 @@ function initOrderForm(): void {
 
 function bootSite(): void {
   document.documentElement.classList.add('js');
+  initChristmasSnow();
   setupLenisAndMotion();
   initMenuToggle();
   initCounters();

@@ -1,10 +1,11 @@
 import React from 'react';
 import { BUSINESS, STORE_UNITS } from '../data/business';
 import { FAQ_ITEMS } from '../data/faq';
-import { buildWhatsAppUrl, safeHref } from '../domain/whatsapp';
+import { buildWhatsAppUrl, sanitizeUrl } from '../domain/whatsapp';
+import { ChristmasCornerOrnament, HollySprigIcon } from './ChristmasDecor';
 
 export const FaqContent: React.FC = () => {
-  const faqHref = safeHref(
+  const faqHref = sanitizeUrl(
     buildWhatsAppUrl('Olá! Tenho uma dúvida sobre sabores ou encomendas na K-Doçuras.')
   );
   return (
@@ -47,9 +48,13 @@ export const FaqContent: React.FC = () => {
 
 export const OrderCtaContent: React.FC = () => (
   <div className="wrap">
-    <div className="agendar revela">
+    <div className="agendar revela" style={{ position: 'relative' }}>
+      <ChristmasCornerOrnament side="esq" />
       <div className="agendar__texto">
-        <p className="etiqueta etiqueta--escura"><i></i>Encomenda rápida</p>
+        <p className="etiqueta etiqueta--escura">
+          <HollySprigIcon size={15} />
+          Encomenda de Natal e vitrine
+        </p>
         <h2 className="agendar__titulo">Peça o seu doce <em>agora.</em></h2>
         <p>Selecione o que deseja e a unidade mais próxima. A mensagem abre pronta no WhatsApp da {BUSINESS.fullTitle}.</p>
       </div>
@@ -57,11 +62,11 @@ export const OrderCtaContent: React.FC = () => (
         <label className="campo">
           <span>O que você procura</span>
           <select className="ui-select" name="produto">
+            <option>Sobremesa de Natal (Bombom de Uva / Red Velvet)</option>
+            <option>Pote Feliz Natal Ganache / Cones Recheados</option>
+            <option>Tortinhas da vitrine (Limão, Abacaxi, Sonho de Valsa)</option>
             <option>Bolo de festa (Morango com creme / decorado)</option>
-            <option>Tortinhas da vitrine (Limão, Sonho de Valsa, Abacaxi)</option>
-            <option>Copo Brownie Trufado / Bolo no Pote / Pudim</option>
-            <option>Bolo Caseiro / Vulcão Bicolor</option>
-            <option>Lata de Presente / Sobremesa na Caixa</option>
+            <option>Copo Brownie Trufado / Pudim / Latas de Presente</option>
           </select>
         </label>
         <label className="campo">
@@ -112,15 +117,15 @@ export const UnitsContent: React.FC = () => (
             <div>
               <dt>Contato</dt>
               <dd>
-                <a href={safeHref(BUSINESS.phoneHref)}>{BUSINESS.phoneDisplay}</a> ·{' '}
-                <a href={safeHref(BUSINESS.instagramUrl)} target="_blank" rel="noopener">{BUSINESS.instagramHandle}</a>
+                <a href={sanitizeUrl(BUSINESS.phoneHref)}>{BUSINESS.phoneDisplay}</a> ·{' '}
+                <a href={sanitizeUrl(BUSINESS.instagramUrl)} target="_blank" rel="noopener">{BUSINESS.instagramHandle}</a>
               </dd>
             </div>
           </dl>
         </div>
         <a
           className="botao botao--linha"
-          href={safeHref(unit.mapsUrl)}
+          href={sanitizeUrl(unit.mapsUrl)}
           target="_blank"
           rel="noopener"
           style={{ color: '#2d1b12', textDecoration: 'none' }}

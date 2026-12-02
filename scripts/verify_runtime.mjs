@@ -78,6 +78,10 @@ async function verifyRuntime() {
           throw new Error(`Marquee esperado ${expectedRows} fileiras em ${route}, encontrado ${rowCount}`);
         }
 
+        const snowCount = await page.locator('#natalNeveLayer .natal-floco').count();
+        if (snowCount < 15) {
+          throw new Error(`Neve e doces natalinos insuficientes em ${route}: ${snowCount}`);
+        }
         await page.setViewportSize({ width: 390, height: 844 });
         const overflow = await page.evaluate(
           () => document.documentElement.scrollWidth > document.documentElement.clientWidth
@@ -85,7 +89,7 @@ async function verifyRuntime() {
         if (overflow) throw new Error(`Overflow horizontal mobile detectado em ${route}`);
         if (errors.length) throw new Error(`Erros runtime em ${route}: ${errors.join('; ')}`);
 
-        console.log(`✅ Runtime Playwright OK [${route}]: isSmooth=${midState.isSmooth}, yMid=${Math.round(midState.yMid)}, yEnd=${Math.round(yEnd)}, rows=${rowCount}`);
+        console.log(`✅ Runtime Playwright OK [${route}]: isSmooth=${midState.isSmooth}, yMid=${Math.round(midState.yMid)}, yEnd=${Math.round(yEnd)}, rows=${rowCount}, snow=${snowCount}`);
         await ctx.close();
       }
     } finally {

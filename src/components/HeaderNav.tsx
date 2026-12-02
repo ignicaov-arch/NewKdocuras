@@ -2,10 +2,11 @@ import React from 'react';
 import { BUSINESS } from '../data/business';
 import { buildWhatsAppUrl, sanitizeUrl } from '../domain/whatsapp';
 import { BrandSeal } from './BrandSeal';
+import { HollySprigIcon } from './ChristmasDecor';
 
 export const HeaderNav: React.FC = () => {
   const orderHref = sanitizeUrl(
-    buildWhatsAppUrl('Olá! Vim pelo site da K-Doçuras e gostaria de fazer uma encomenda.')
+    buildWhatsAppUrl('Olá! Vim pelo site de Natal da K-Doçuras e gostaria de fazer uma encomenda.')
   );
   const telHref = sanitizeUrl(BUSINESS.phoneHref);
 
@@ -13,8 +14,11 @@ export const HeaderNav: React.FC = () => {
     <>
       <div className="nap-bar">
         <div className="wrap nap-bar__inner">
-          <p style={{ margin: 0 }}>
-            <strong>{BUSINESS.fullTitle}</strong> · R. Aladim Leite de Faria, 100 · Medeiros e Bambuí/MG
+          <p style={{ margin: 0, display: 'flex', alignItems: 'center', gap: '8px' }}>
+            <HollySprigIcon size={16} />
+            <span>
+              <strong>{BUSINESS.fullTitle}</strong> · Especial de Natal · R. Aladim Leite de Faria, 100 · Medeiros e Bambuí/MG
+            </span>
           </p>
           <div style={{ display: 'flex', alignItems: 'center', gap: '14px' }}>
             <a className="nap-bar__tel" href={telHref}>

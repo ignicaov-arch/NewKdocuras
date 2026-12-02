@@ -78,10 +78,10 @@ export const STORE_UNITS: readonly StoreUnit[] = [
 ] as const;
 
 export const MARQUEE_ITEMS: readonly { text: string; italic?: boolean }[] = [
+  { text: 'Sobremesas de Natal na Caixa' },
+  { text: 'Tortinhas de Limão e Abacaxi', italic: true },
+  { text: 'Bombom de Uva & Red Velvet' },
+  { text: 'Cones Recheados de Natal', italic: true },
   { text: 'Bolos de Morango com Creme' },
-  { text: 'Tortinhas Gourmet', italic: true },
-  { text: 'Copo Brownie Trufado' },
-  { text: 'Pudim de Leite Condensado', italic: true },
-  { text: 'Bolos Caseiros Vulcão' },
-  { text: 'Presentes com Laço Dourado', italic: true }
+  { text: 'Pote Feliz Natal Ganache', italic: true }
 ];

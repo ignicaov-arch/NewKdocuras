@@ -28,7 +28,7 @@ export const BrandSeal: React.FC<BrandSealProps> = ({ size = 38, className = 'sh
     />
     <path
       d="M22 22v20M22 32l8.5-8.5M22 32l9 9.5"
-      stroke="#2d1b12"
+      stroke="#7c1e1e"
       strokeWidth="3.2"
       strokeLinecap="round"
       strokeLinejoin="round"
@@ -36,12 +36,12 @@ export const BrandSeal: React.FC<BrandSealProps> = ({ size = 38, className = 'sh
     />
     <path
       d="M35 23.5h3.5c4.6 0 7.8 3.5 7.8 8.5s-3.2 8.5-7.8 8.5H35v-17Z"
-      stroke="#2d1b12"
+      stroke="#7c1e1e"
       strokeWidth="2.8"
       strokeLinejoin="round"
       vectorEffect="non-scaling-stroke"
     />
-    <circle cx="32" cy="14" r="1.6" fill="#c99a4e" />
-    <circle cx="32" cy="50" r="1.6" fill="#79bfa6" />
+    <circle cx="32" cy="14" r="1.7" fill="#8b1e24" />
+    <circle cx="32" cy="50" r="1.7" fill="#1b5a46" />
   </svg>
 );

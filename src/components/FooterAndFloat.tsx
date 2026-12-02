@@ -1,10 +1,11 @@
 import React from 'react';
 import { BUSINESS, STORE_UNITS } from '../data/business';
 import { buildWhatsAppUrl, sanitizeUrl } from '../domain/whatsapp';
+import { HollySprigIcon } from './ChristmasDecor';
 
 export const FooterContent: React.FC = () => {
   const wppHref = sanitizeUrl(
-    buildWhatsAppUrl('Olá! Vim pelo site da K-Doçuras Confeitaria e quero fazer um pedido.')
+    buildWhatsAppUrl('Olá! Vim pelo site da K-Doçuras Confeitaria e quero fazer um pedido de Natal.')
   );
   const igHref = sanitizeUrl(BUSINESS.instagramUrl);
   const telHref = sanitizeUrl(BUSINESS.phoneHref);
@@ -16,7 +17,7 @@ export const FooterContent: React.FC = () => {
           <p className="rodape__frase">
             <em>{BUSINESS.slogan}.</em>
             <br />
-            Confeitaria artesanal desde {BUSINESS.foundedYear}.
+            Feliz Natal da {BUSINESS.fullTitle}.
           </p>
           <address className="rodape__nap">
             <strong>{BUSINESS.legalName}</strong> · CNPJ {BUSINESS.cnpj}
@@ -41,7 +42,10 @@ export const FooterContent: React.FC = () => {
       </div>
       <p className="rodape__marca" aria-hidden="true">K-Doçuras<span>.</span></p>
       <div className="wrap rodape__base">
-        <span>© {new Date().getFullYear()} {BUSINESS.fullTitle} · Por {BUSINESS.founder} ({BUSINESS.founderHandle})</span>
+        <span style={{ display: 'inline-flex', alignItems: 'center', gap: '8px' }}>
+          <HollySprigIcon size={15} />
+          © {new Date().getFullYear()} {BUSINESS.fullTitle} · Por {BUSINESS.founder} ({BUSINESS.founderHandle})
+        </span>
         <a href="/politica-de-privacidade" style={{ color: '#bfe8d9' }}>Política de Privacidade e LGPD</a>
       </div>
     </div>

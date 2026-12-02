@@ -4,6 +4,7 @@ import '../styles/base.css';
 import '../styles/sections.css';
 import '../styles/menus.css';
 import '../styles/reviews.css';
+import '../styles/christmas.css';
 import { BUSINESS } from '../data/business';
 import { buildHomeSchemaGraph } from '../domain/seoSchema';
 import { buildWhatsAppUrl, sanitizeUrl } from '../domain/whatsapp';
@@ -62,7 +63,7 @@ const speculationJson = JSON.stringify({
     <main>
       <section class="hero" id="inicio" data-section="hero">
         <HeroSectionBody>
-          <p class="etiqueta etiqueta--clara"><i></i>Confeitaria artesanal desde {BUSINESS.foundedYear}</p>
+          <p class="etiqueta etiqueta--clara"><i></i>Edição Especial de Natal · Desde {BUSINESS.foundedYear}</p>
           <h1 class="hero__titulo">Doce na medida certa.<br /><em>Feito para marcar o dia.</em></h1>
           <p class="hero__lead">
             {BUSINESS.slogan}. Bolos de morango com creme, tortinhas gourmet, copo brownie trufado e presentes artesanais preparados em Medeiros e Bambuí MG.
